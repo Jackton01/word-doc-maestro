@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,status
+12345,Jackton Nyaga,Wireless Headphones,2,Delivered
+98765,Alice Wanjiku,Smart Watch,1,In transit
+11111,John Otieno,Laptop Stand,3,Processing
